@@ -139,15 +139,31 @@
             margin-top: 0.65rem;
         }
 
-        .ig-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.45rem;
-            margin-top: 1rem;
-            color: var(--primary);
-            font-weight: 600;
-            text-decoration: none;
-        }
+        .ig-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+    padding: 0.65rem 1.15rem;
+    background-color: #0f172a;
+    color: #ffffff;
+    font-size: 0.925rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background-color 0.2s, transform 0.15s;
+}
+
+.ig-btn:hover {
+    background-color: #e1306c;
+    transform: translateY(-1px);
+}
+
+.ig-btn svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
         
         .pillars {
             display: grid;
