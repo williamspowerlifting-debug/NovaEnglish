@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova English | ESL Courses & Learning Apps by Maria Lipnitskaya</title>
+    <meta name="description" content="Nova English — Interactive ESL courses by Maria Lipnitskaya and smart language-learning apps. Launching soon.">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --primary: #2563eb;
+            --primary-hover: #1d4ed8;
+            --accent-bg: #eff6ff;
+            --border: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 3rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.025em;
+            color: var(--text-main);
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        .badge {
+            background-color: var(--accent-bg);
+            color: var(--primary);
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 0.35rem 0.85rem;
+            border-radius: 9999px;
+            border: 1px solid #bfdbfe;
+        }
+
+        .hero {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 3.5rem;
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 5vw, 3.25rem);
+            font-weight: 700;
+            line-height: 1.15;
+            letter-spacing: -0.03em;
+            margin-bottom: 1.25rem;
+        }
+
+        .hero p {
+            font-size: 1.125rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+        }
+
+        .notify-form {
+            display: flex;
+            gap: 0.75rem;
+            max-width: 480px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+        }
+
+        .notify-form input[type="email"] {
+            flex: 1;
+            min-width: 240px;
+            padding: 0.85rem 1rem;
+            font-size: 1rem;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .notify-form input[type="email"]:focus {
+            border-color: var(--primary);
+        }
+
+        .notify-form button {
+            padding: 0.85rem 1.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            color: #ffffff;
+            background-color: var(--primary);
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .notify-form button:hover {
+            background-color: var(--primary-hover);
+        }
+
+        .form-note {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-top: 0.65rem;
+        }
+
+        .pillars {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+        }
+
+        .card-tag {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .card h2 {
+            font-size: 1.35rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.975rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.875rem;
+        }
+
+        footer a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo">Nova<span>English</span></div>
+            <span class="badge">Launching Soon</span>
+        </header>
+
+        <main>
+            <section class="hero">
+                <h1>Master Real-World English with Modern Teaching & Smart Tools</h1>
+                <p>
+                    Welcome to <strong>novaenglish.net</strong> — the upcoming home for practical ESL courses led by <strong>Maria Lipnitskaya</strong> and next-generation apps built for English learners and teachers.
+                </p>
+
+                <!-- Replace YOUR_FORM_ID with a free Formspree or Web3Forms endpoint to collect emails on static GitHub Pages -->
+                <form class="notify-form" action="https://formspree.io" method="POST">
+                    <input type="email" name="email" placeholder="Enter your email for early access..." required>
+                    <button type="submit">Notify Me</button>
+                </form>
+                <p class="form-note">Get notified when new courses and ESL apps go live. No spam.</p>
+            </section>
+
+            <section class="pillars">
+                <div class="card">
+                    <span class="card-tag">ESL Coaching & Courses</span>
+                    <h2>English with Maria Lipnitskaya</h2>
+                    <p>
+                        Structured courses, speaking workshops, and practical lessons designed to help you speak naturally, build confidence, and reach fluency faster.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <span class="card-tag">EdTech & Software</span>
+                    <h2>Interactive ESL Apps</h2>
+                    <p>
+                        Smart, AI-assisted study tools that turn real-world videos and content into interactive exercises—built for both independent learners and ESL educators.
+                    </p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Nova English (novaenglish.net) &bull; Maria Lipnitskaya. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
