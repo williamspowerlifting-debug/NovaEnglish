@@ -94,51 +94,6 @@
             margin-bottom: 2rem;
         }
 
-        .notify-form {
-            display: flex;
-            gap: 0.75rem;
-            max-width: 480px;
-            margin: 0 auto;
-            flex-wrap: wrap;
-        }
-
-        .notify-form input[type="email"] {
-            flex: 1;
-            min-width: 240px;
-            padding: 0.85rem 1rem;
-            font-size: 1rem;
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            outline: none;
-            transition: border-color 0.2s;
-        }
-
-        .notify-form input[type="email"]:focus {
-            border-color: var(--primary);
-        }
-
-        .notify-form button {
-            padding: 0.85rem 1.5rem;
-            font-size: 1rem;
-            font-weight: 600;
-            color: #000000;
-            background-color: var(--primary);
-            border: none;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: background-color 0.2s;
-        }
-
-        .notify-form button:hover {
-            background-color: var(--primary-hover);
-        }
-
-        .form-note {
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            margin-top: 0.65rem;
-        }
-
         .ig-btn {
     display: inline-flex;
     align-items: center;
@@ -234,12 +189,6 @@
                     Welcome to <strong>novaenglish.net</strong> — the upcoming home for practical ESL courses led by <strong>Maria Lipnitskaya</strong> and next-generation apps built for English learners and teachers.
                 </p>
 
-                <!-- Replace YOUR_FORM_ID with a free Formspree or Web3Forms endpoint to collect emails on static GitHub Pages -->
-                <form class="notify-form" action="https://formspree.io" method="POST">
-                    <input type="email" name="email" placeholder="Enter your email for early access..." required>
-                    <button type="submit">Notify Me</button>
-                </form>
-                <p class="form-note">Get notified when new courses and ESL apps go live. No spam.</p>
             </section>
 
             <section class="pillars">
